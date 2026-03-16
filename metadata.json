@@ -1,0 +1,5 @@
+{
+  "name": "Infinite Image Canvas",
+  "description": "A borderless plane view for organizing and viewing multiple folders of images as draggable bubbles.",
+  "requestFramePermissions": []
+}
